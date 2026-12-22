@@ -1,0 +1,10 @@
+node_modules/
+.tmp/
+*.log
+.DS_Store
+Thumbs.db
+
+# Local runtime data should never enter the plugin repository.
+profile.md
+state.json
+projects/

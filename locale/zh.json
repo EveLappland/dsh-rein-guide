@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ReinGuide 约束与指引",
+    "description": "为 standard、ptc、cordis 会话提供常驻行为约束和隐式更新的用户画像；可在会话菜单、工作区菜单和设置中分别控制画像注入与更新，并查看全部会话的用量。"
+  }
+}

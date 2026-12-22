@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ReinGuide constraint and guidance",
+    "description": "Always-on guidance for standard, ptc, and cordis sessions, with a silently inferred user profile, per-session and per-workspace controls for profile injection and updates, and usage statistics across sessions."
+  }
+}
